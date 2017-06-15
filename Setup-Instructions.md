@@ -91,4 +91,4 @@ screen -S discord
 cd discord-bots
 make run
 ```
-Once the bots are running, you can disconnect from the session with `C-a-d` and resume your normal activities. The bots will continue to run. To reconnect to the session, you can do that with `screen -r session`.
+Once the bots are running, you can disconnect from the session with `C-a-d` and resume your normal activities. The bots will continue to run. To reconnect to the session, you can do that with `screen -r discord`.
